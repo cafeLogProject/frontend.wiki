@@ -131,13 +131,11 @@ server: {
 }
 ```
 
-React Router를 사용한 Protected Route 구현에 대해 작성하겠습니다.
-
 # Protected Route 구현
 
 ## 기본 구조
 
-프로젝트에서는 인증이 필요한 라우트에 대해 `ProtectedRoute` 컴포넌트를 사용하여 보호하고 있습니다.
+프로젝트에서는 인증이 필요한 라우트에 대해 `ProtectedRoute` 컴포넌트를 사용하여 보호
 
 <details>
 <summary>코드 예시</summary>
