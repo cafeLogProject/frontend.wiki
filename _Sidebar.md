@@ -1,20 +1,6 @@
 # 📌 Home
 [🏠 Home](https://github.com/cafeLogProject/frontend/wiki)
 
-# 📅 Planning
-- [⚒️ Skill spec](https://naver.com)
-- [📋 Feature list](https://naver.com)
-- [🎥 Demo](https://naver.com)
-- [🛠 Prototype](https://naver.com)
-
-# 🔥 Agile Process
-<details>
-<summary>🌀 Scrum</summary>
-
-- [📌 스크럼](https://naver.com/210799-스크럼)
-
-</details>
-
 # 🌟 Project Details
 - [🍵 BrewScape 프로젝트 소개](https://github.com/cafeLogProject/frontend/wiki/BrewScape-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 - [🎨 스타일링 시스템](https://github.com/cafeLogProject/frontend/wiki/%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C)
