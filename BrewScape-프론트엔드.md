@@ -1529,3 +1529,40 @@ MainLayout 컴포넌트에서 실제 뷰포트 높이를 계산하여 CSS 변수
 #### 주요 특징
 - useEffect를 사용하여 뷰포트 높이를 계산하고 리사이즈 이벤트를 처리
 - SCSS에서 vh 단위와 계산된 CSS 변수를 모두 사용하여 폴백을 포함한 안정적인 높이 설정을 구현
+
+## Zustand를 사용한 네비게이션 처리 
+
+1. **네비게이션 스토어 구조**:
+```ts
+interface NavigationStore {
+  returnPath: string | null;      // 돌아갈 경로 저장
+  isFromFooter: boolean;          // 푸터에서 시작된 네비게이션인지 여부
+  setReturnPath: (path: string | null) => void;
+  setIsFromFooter: (value: boolean) => void;
+}
+```
+
+2. **사용 예시** - 리뷰 작성 페이지(WriteReview.tsx)에서:
+```tsx
+const { returnPath, setReturnPath } = useNavigationStore();
+
+useEffect(() => {
+  const from = location.state?.from;
+  const searchParams = location.state?.searchParams;
+  if (from) {
+    const returnTo = searchParams ? `${from}${searchParams}` : from;
+    setReturnPath(returnTo);
+  }
+}, [location.state, setReturnPath]);
+```
+
+3. **분기 처리**:
+- 검색 페이지에서 접근했을 경우 (from: "/search")
+- 초안 목록에서 접근했을 경우 (from: "/draft")
+- 기타 경로에서 접근했을 경우 기본 경로("/")로 리다이렉션
+
+4. **상태 보존**:
+- 페이지 이동 시에도 returnPath가 유지됨
+- 리뷰 작성 완료 후 원래 있던 페이지로 복귀 가능
+
+이러한 방식으로 복잡한 네비게이션 흐름을 전역적으로 관리하면서 일관된 사용자 경험을 제공합니다.
