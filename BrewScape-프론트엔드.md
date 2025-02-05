@@ -296,8 +296,7 @@ Protected Route로 감싸진 컴포넌트는 인증된 사용자만 접근할 �
 <details>
 <summary>코드 예시</summary>
 
-```
-16:35:src/app/auth/useAuthStore.ts
+```typescript:src/app/auth/useAuthStore.ts
   login: async (provider: string) => {
     const isRemote: boolean = import.meta.env.VITE_APP_REMOTE
     const isProduction: boolean = import.meta.env.MODE === 'production'
