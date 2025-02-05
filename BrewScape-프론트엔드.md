@@ -1565,11 +1565,11 @@ useEffect(() => {
 
 이러한 방식으로 복잡한 네비게이션 흐름을 전역적으로 관리하면서 일관된 사용자 경험을 제공합니다.
 
-# Zustand 상태 관리 라이브러리 활용
+## Zustand 상태 관리 라이브러리 활용
 
-## 1. 주요 스토어 구성
+### 1. 주요 스토어 구성
 
-### 1.1 리뷰 초안 스토어
+#### 1.1 리뷰 초안 스토어
 ```typescript
 export const useReviewDraftStore = create<ReviewDraftStore>()(
   persist(
@@ -1602,7 +1602,7 @@ export const useReviewDraftStore = create<ReviewDraftStore>()(
 - 부분 업데이트 지원
 - 선택적 필드 보존 가능
 
-### 1.2 초안 카운터 스토어
+#### 1.2 초안 카운터 스토어
 ```typescript
 interface DraftCountStore {
   count: number;
@@ -1615,9 +1615,9 @@ export const useDraftCountStore = create<DraftCountStore>((set) => ({
 }));
 ```
 
-## 2. 컴포넌트 간 상태 공유
+### 2. 컴포넌트 간 상태 공유
 
-### 2.1 props drilling 해결
+#### 2.1 props drilling 해결
 기존에는 AppRouter → MainLayout → Header → DraftCounter로 이어지는 복잡한 props 전달이 필요했으나, Zustand를 통해 직접 상태 접근이 가능해짐:
 
 ```typescript
@@ -1628,7 +1628,7 @@ const DraftCounter = () => {
 };
 ```
 
-### 2.2 실시간 상태 동기화
+#### 2.2 실시간 상태 동기화
 DraftList에서 초안 목록이 변경될 때마다 카운터가 자동으로 업데이트됨:
 
 ```typescript
@@ -1640,7 +1640,7 @@ useEffect(() => {
 }, [draftListQuery.data, setCount]);
 ```
 
-## 3. 도입 효과
+### 3. 도입 효과
 
 1. **개발 생산성 향상**
    - 보일러플레이트 코드 최소화
