@@ -292,8 +292,10 @@ Protected Route로 감싸진 컴포넌트는 인증된 사용자만 접근할 �
 현재 프로젝트의 인증 흐름은 다음과 같이 구성되어 있습니다:
 
 ### 1. OAuth 로그인 요청
+
 <details>
 <summary>코드 예시</summary>
+
 ```
 16:35:src/app/auth/useAuthStore.ts
   login: async (provider: string) => {
@@ -317,7 +319,9 @@ Protected Route로 감싸진 컴포넌트는 인증된 사용자만 접근할 �
     }
   },
 ```
+
 </details>
+
 이 부분에서:
 
 - 개발/운영 환경에 따라 다른 로그인 처리
