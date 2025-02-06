@@ -8,3 +8,4 @@
 - [🎨 스타일링 시스템](https://github.com/cafeLogProject/frontend/wiki/%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C)
 - [🚀 핵심 기능 구현 - API](https://github.com/cafeLogProject/frontend/wiki/%ED%95%B5%EC%8B%AC-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%E2%80%90-API)
 - [🗂️ 핵심 기능 구현 - Zustand](https://github.com/cafeLogProject/frontend/wiki/%ED%95%B5%EC%8B%AC-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%E2%80%90-Zustand)
+- [📷 핵심 기능 구현 - 사진 업로더](https://github.com/cafeLogProject/frontend/wiki/%ED%95%B5%EC%8B%AC-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%E2%80%90-%EC%82%AC%EC%A7%84-%EC%97%85%EB%A1%9C%EB%8D%94)
