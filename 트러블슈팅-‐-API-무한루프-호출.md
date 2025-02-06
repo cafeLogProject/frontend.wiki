@@ -39,7 +39,7 @@ const CafeSearchComponent = () => {
 ### 해결 방안
 
 **useCallback을 통한 함수 메모이제이션**
-    ```typescript
+```typescript
     const CafeSearchComponent = () => {
       const [cafes, setCafes] = useState([]);
       
@@ -52,8 +52,7 @@ const CafeSearchComponent = () => {
         searchCafes(searchParams.get("name"));
       }, [searchCafes]);
     };
-    ```
-
+```
 ### 추가 최적화
 1.  **API 훅 최적화**
 - API 호출 함수들을 custom hook으로 분리하여 관리
