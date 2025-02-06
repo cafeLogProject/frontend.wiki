@@ -73,7 +73,7 @@ export function useApi<T>(initialState?: T) {
 
 </details>
 
-### 4\. 도입 효과
+### 3\. 도입 효과
 
 1.  **개발 생산성 향상**
     *   반복적인 API 설정 코드 제거
