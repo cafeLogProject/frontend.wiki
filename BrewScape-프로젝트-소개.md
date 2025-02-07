@@ -70,6 +70,7 @@
 - `@tanstack/react-query`: 서버 상태 관리
 - `zustand`: 전역 상태 관리
 - `msw`: API 모킹
+- `swiper, react-modal, react-toastify` : UI/UX
 
 ### 코드 품질
 
