@@ -46,6 +46,8 @@
 - SCSS Modules
     - 컴포넌트별 스코프된 스타일링
     - `*.module.scss` 파일 사용
+    - 7-1 pattern 사용
+    - bem 방법론 적용
 
 ### 테스트 및 개발 도구
 
